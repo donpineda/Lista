@@ -74,6 +74,10 @@ http://181.224.200.5:2277/play/a02l/index.m3u8
 http://15.204.246.24:8080/HistoryHD/index.m3u8
 
 
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/donpineda/Lista/refs/heads/main/logos/history2.png", HISTORY 2
+http://181.225.190.242:8000/play/a023
+
+
 
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/donpineda/Lista/refs/heads/main/logos/lovenature.png", Love Nature
 https://bantel-cdn1.iptvperu.tv:1936/ZyphraCast/love-nature/chunks.m3u8
