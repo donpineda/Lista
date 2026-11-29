@@ -9,12 +9,16 @@ https://redirector.rudo.video/hls-video/10b92cafdf3646cbc1e727f3dc76863621a327fd
 https://unlimited1-cl-isp.dps.live/mega/mega.smil/playlist.m3u8?PlaylistM3UCL
 
 
+
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/donpineda/Lista/refs/heads/main/logos/canal%2013.png", Canal 13 FHD
+http://181.78.79.131:8000/play/a0n4
+
+
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/donpineda/Lista/refs/heads/main/logos/canal%2013.png", Canal 13 HD
 https://redirector.dps.live/hls/13cl/playlist.m3u8
 
 
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/donpineda/Lista/refs/heads/main/logos/canal%2013.png", Canal 13 FHD
-http://181.78.79.131:8000/play/a0n4
+
 
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/donpineda/Lista/refs/heads/main/logos/tvn.png", TVN
 http://190.60.48.151:8010/play/a0aq/index.m3u8
