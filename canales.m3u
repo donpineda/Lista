@@ -27,11 +27,14 @@ http://190.60.48.151:8010/play/a0aq/index.m3u8
 https://mdstrm.com/live-stream-playlist/689ba606ecfe7915e1f8f741.m3u8?WebM3UCL
 
 
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/donpineda/Lista/refs/heads/main/logos/cnn-chile.png", CNN Chile 1
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/donpineda/Lista/refs/heads/main/logos/cnn-chile.png", CNN Chile [opción 1]
+http://200.59.191.177:8000/play/a0qi/index.m3u8
+
+
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/donpineda/Lista/refs/heads/main/logos/cnn-chile.png", CNN Chile [opción 2]
 http://190.151.80.244:9990/play/a0l2/index.m3u8
 
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/donpineda/Lista/refs/heads/main/logos/cnn-chile.png", CNN Chile 2
-http://200.59.191.177:8000/play/a0qi/index.m3u8
+
 
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/donpineda/Lista/refs/heads/main/logos/t13.png", T13
 https://redirector.rudo.video/hls-video/10b92cafdf3646cbc1e727f3dc76863621a327fd/t13/t13.smil/playlist.m3u8
@@ -53,11 +56,15 @@ http://209.45.101.130:8040/play/a03s/index.m3u8
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/donpineda/Lista/refs/heads/main/logos/tntsportspremium.png", TNT Sports Premium
 http://181.78.79.131:8000/play/a0q9
 
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/donpineda/Lista/refs/heads/main/logos/espnpremium.png", 1 ESPN Premium
+
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/donpineda/Lista/refs/heads/main/logos/espnpremium.png", ESPN Premium [opción 1]
+http://186.33.40.97:8789/play/22
+
+
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/donpineda/Lista/refs/heads/main/logos/espnpremium.png", ESPN Premium [opción 2]
 http://181.78.79.131:8000/play/a0r2
 
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/donpineda/Lista/refs/heads/main/logos/espnpremium.png", 2 ESPN Premium
-http://186.33.40.97:8789/play/22
+
 
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/donpineda/Lista/refs/heads/main/logos/espn1.png", ESPN
 http://209.14.98.142:8000/play/a0xe/index.m3u8
