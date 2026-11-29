@@ -57,7 +57,7 @@ http://209.45.101.130:8040/play/a03s/index.m3u8
 http://181.78.79.131:8000/play/a0q9
 
 
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/donpineda/Lista/refs/heads/main/logos/espnpremium.png", ESPN Premium [opción 1]
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/donpineda/Lista/refs/heads/main/logos/espnpremium.png", ESPN Premium
 http://186.33.40.97:8789/play/22
 
 
