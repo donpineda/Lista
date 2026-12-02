@@ -103,6 +103,10 @@ http://181.224.200.5:2277/play/a02l/index.m3u8
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/donpineda/Lista/refs/heads/main/logos/campoabierto.png", Campo Abierto
 https://v2.tustreaming.cl/catvlive/index.m3u8
 
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/donpineda/Lista/refs/heads/main/logos/canalrural.png", Canal Rural
+https://manifest.googlevideo.com/api/manifest/hls_playlist/expire/1796265503/ei/v4EQa6-aLoay4dUPj9SiyQg/ip/191.119.76.25/id/w78Zr0J-dIs.7/itag/96/source/yt_live_broadcast/requiressl/yes/ratebypass/yes/live/1/sgoap/gir%3Dyes%3Bitag%3D140/sgovp/gir%3Dyes%3Bitag%3D137/rqh/1/hls_chunk_host/rr1---sn-8ug-jj26.googlevideo.com/xpc/EgVo2aDSNQ%3D%3D/ss/1/ssa/1/bui/AZFAFb_uIeYsnFnavSlek4VnM-iBWlWVvjrODJ0JUpWhJ5vARBANn7wkN_9wuB0k88_nIZZG1ZDrsiz8/spc/nfZ8ZqdWuStaH9e4XSUo1A3P5x2SFdF-mA3wDjtC2bBOCwtxHd8xoEQhhG2P/vprv/1/reg/0/playlist_type/LIVE/initcwndbps/3596000/met/1796243903,/mh/4R/mm/44/mn/sn-8ug-jj26/ms/lva/mv/m/mvi/1/pl/24/rms/lva,lva/dover/11/pacing/0/epbp/1/keepalive/yes/fexp/51565116/mt/1796243387/sparams/expire,ei,ip,id,itag,source,requiressl,ratebypass,live,sgoap,sgovp,rqh,xpc,ss,ssa,bui,spc,vprv,reg,playlist_type/sig/AE0s2JYwRAIgOefxdJbu5JNUbPCIcNIgnfuhSfXASqOfPpJo11ORCtgCIEvcs7sG6s5anwSL6RDJb_vnmW6W-UsiBHQYz25bZYva/lsparams/hls_chunk_host,initcwndbps,met,mh,mm,mn,ms,mv,mvi,pl,rms/lsig/APaTxxMwRAIgB6kT0AnW_iaVCZlICe509jD0X7PcyYtB_lLRpZx_6f0CIB9e7GHedVcmErwFNaGHsqCVorg5oDIkm4Dwjh0Mn-1m/playlist/index.m3u8
+
+
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/donpineda/Lista/refs/heads/main/logos/13cultura.png", 13 Cultura
 https://origin.dpsgo.com/ssai/event/GI-9cp_bT8KcerLpZwkuhw/master.m3u8
 
