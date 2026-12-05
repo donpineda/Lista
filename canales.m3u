@@ -69,7 +69,7 @@ http://186.33.40.97:8789/play/22
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/donpineda/Lista/refs/heads/main/logos/espn1.png", ESPN
 http://209.14.98.142:8000/play/a0xe/index.m3u8
 
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/donpineda/Lista/refs/heads/main/logos/espn2.png", ESPN 2
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/donpineda/Lista/refs/heads/main/logos/espn22.png", ESPN 2
 http://181.224.200.5:2277/play/a02c/index.m3u8
 
 
