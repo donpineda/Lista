@@ -23,7 +23,7 @@ https://redirector.dps.live/hls/13cl/playlist.m3u8
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/donpineda/Lista/refs/heads/main/logos/tvn.png", TVN
 http://190.60.48.151:8010/play/a0aq/index.m3u8
 
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/donpineda/Lista/refs/heads/main/logos/24%20horas.png", TVN 24 Horas
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/donpineda/Lista/refs/heads/main/logos/24%20horas.png", 24 Horas
 https://mdstrm.com/live-stream-playlist/689ba606ecfe7915e1f8f741.m3u8?WebM3UCL
 
 
@@ -69,7 +69,7 @@ http://186.33.40.97:8789/play/22
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/donpineda/Lista/refs/heads/main/logos/espn1.png", ESPN
 http://209.14.98.142:8000/play/a0xe/index.m3u8
 
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/donpineda/Lista/refs/heads/main/logos/espn2.png", ESPN 2
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/donpineda/Lista/refs/heads/main/logos/ESPN2.png", ESPN 2
 http://181.224.200.5:2277/play/a02c/index.m3u8
 
 
