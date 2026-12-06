@@ -105,8 +105,7 @@ https://origin.dpsgo.com/ssai/event/GI-9cp_bT8KcerLpZwkuhw/master.m3u8
 
 
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/donpineda/Lista/refs/heads/main/logos/history.png", HISTORY
-http://45.186.106.207:8000/play/a00p/index.m3u8
-
+http://15.204.246.24:8080/HistoryHD/index.m3u8
 
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/donpineda/Lista/refs/heads/main/logos/history2.png", HISTORY 2
 http://181.225.190.242:8000/play/a023
