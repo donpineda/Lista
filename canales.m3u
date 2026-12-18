@@ -52,6 +52,55 @@ https://mdstrm.com/live-stream-playlist/580a80b827de0ae2086ea6d8.m3u8?PlaylistM3
 http://45.225.95.154:8081/mcg/chileinforma/playlist.m3u8?PlaylistM3UCL
 
 
+
+
+
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/donpineda/Lista/refs/heads/main/logos/campoabierto.png", Campo Abierto
+https://v2.tustreaming.cl/catvlive/index.m3u8
+
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/donpineda/Lista/refs/heads/main/logos/canalrural.png", Canal Rural
+https://manifest.googlevideo.com/api/manifest/hls_playlist/expire/1796542245/ei/xboUa9_MHM6gobIPyJS0kAQ/ip/191.119.76.25/id/w78Zr0J-dIs.7/itag/96/source/yt_live_broadcast/requiressl/yes/ratebypass/yes/live/1/sgoap/gir%3Dyes%3Bitag%3D140/sgovp/gir%3Dyes%3Bitag%3D137/rqh/1/hls_chunk_host/rr1---sn-8ug-jj26.googlevideo.com/xpc/EgVo2aDSNQ%3D%3D/ss/1/ssa/1/bui/AZFAFb_B8rVdXYVKhNbB6UVRpPrFDubeF2R3FWBaL_vLTr4CRIoq-C8YhgH24lYbgjPicfyvc0I5d_sV/spc/nfZ8ZpF6qGEkXRfEYeDR8XUv7L_6LN6mIFhYuaZpW9HqpcZlrF-B7zCgULlp/vprv/1/reg/0/playlist_type/LIVE/initcwndbps/2961500/met/1796520645,/mh/4R/mm/44/mn/sn-8ug-jj26/ms/lva/mv/m/mvi/1/pl/24/rms/lva,lva/dover/11/pacing/0/epbp/1/keepalive/yes/fexp/51565115,52390982/mt/1796520056/sparams/expire,ei,ip,id,itag,source,requiressl,ratebypass,live,sgoap,sgovp,rqh,xpc,ss,ssa,bui,spc,vprv,reg,playlist_type/sig/AE0s2JYwRAIgc7we81NqxOrvde6tmbHEHTL2a8lQzwMocAz_8zkZPHYCIHshFk_wzw9csU2jd837YG6FUVcy-oqIQ9nEK-MCaAuP/lsparams/hls_chunk_host,initcwndbps,met,mh,mm,mn,ms,mv,mvi,pl,rms/lsig/APaTxxMwRQIhAPeHIFQ7D0xjA-KPzS9V7IW77_7gI6pB3O1aOoCketxwAiBtexCc34xs5nJOCpCjeUlOzeT0muOLA1eANX58eSn5Kw%3D%3D/playlist/index.m3u8
+
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/donpineda/Lista/refs/heads/main/logos/13cultura.png", 13 Cultura
+https://origin.dpsgo.com/ssai/event/GI-9cp_bT8KcerLpZwkuhw/master.m3u8
+
+
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/donpineda/Lista/refs/heads/main/logos/history.png", HISTORY
+http://15.204.246.24:8080/HistoryHD/index.m3u8
+
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/donpineda/Lista/refs/heads/main/logos/history2.png", HISTORY 2
+http://181.225.190.242:8000/play/a023
+
+
+
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/donpineda/Lista/refs/heads/main/logos/lovenature.png", Love Nature
+https://bantel-cdn1.iptvperu.tv:1936/ZyphraCast/love-nature/chunks.m3u8
+
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/donpineda/Lista/refs/heads/main/logos/lovenature.png", Love Nature 4K
+https://pb-ehs1glsha1juy.akamaized.net/Love_Nature_4Kp2160.m3u8
+
+#EXTINF:-1,Stingray Naturescape
+https://lotus.stingray.com/manifest/naturescape-a003-montreal/samsungtvplus/master.m3u8
+
+#EXTINF:-1,Ocean Vibes 4K
+http://pb-vt93jy06rfty1.akamaized.net/SONOS45.m3u8
+
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/donpineda/Lista/refs/heads/main/logos/animalplanett.png",Animal Planet
+http://181.224.255.210:8001/play/a0lz/index.m3u8
+
+
+
+
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/donpineda/Lista/refs/heads/main/logos/natgeo.png", National Geographic
+http://190.64.129.98:8080/NATGEO/index.m3u8
+
+
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/donpineda/Lista/refs/heads/main/logos/discovery.png", Discovery Channel
+http://190.61.42.218:9000/play/a05k/index.m3u8
+
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/donpineda/Lista/refs/heads/main/logos/discoverys.png", Discovery Science
+http://181.78.79.131:8000/play/a0pb
+
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/donpineda/Lista/refs/heads/main/logos/tntsports.png", TNT Sports
 http://209.45.101.130:8040/play/a03s/index.m3u8
 
@@ -91,50 +140,4 @@ http://181.224.200.5:2277/play/a02h/index.m3u8
 
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/donpineda/Lista/refs/heads/main/logos/espn7.png",ESPN 7
 http://181.224.200.5:2277/play/a02l/index.m3u8
-
-
-
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/donpineda/Lista/refs/heads/main/logos/campoabierto.png", Campo Abierto
-https://v2.tustreaming.cl/catvlive/index.m3u8
-
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/donpineda/Lista/refs/heads/main/logos/canalrural.png", Canal Rural
-https://manifest.googlevideo.com/api/manifest/hls_playlist/expire/1796542245/ei/xboUa9_MHM6gobIPyJS0kAQ/ip/191.119.76.25/id/w78Zr0J-dIs.7/itag/96/source/yt_live_broadcast/requiressl/yes/ratebypass/yes/live/1/sgoap/gir%3Dyes%3Bitag%3D140/sgovp/gir%3Dyes%3Bitag%3D137/rqh/1/hls_chunk_host/rr1---sn-8ug-jj26.googlevideo.com/xpc/EgVo2aDSNQ%3D%3D/ss/1/ssa/1/bui/AZFAFb_B8rVdXYVKhNbB6UVRpPrFDubeF2R3FWBaL_vLTr4CRIoq-C8YhgH24lYbgjPicfyvc0I5d_sV/spc/nfZ8ZpF6qGEkXRfEYeDR8XUv7L_6LN6mIFhYuaZpW9HqpcZlrF-B7zCgULlp/vprv/1/reg/0/playlist_type/LIVE/initcwndbps/2961500/met/1796520645,/mh/4R/mm/44/mn/sn-8ug-jj26/ms/lva/mv/m/mvi/1/pl/24/rms/lva,lva/dover/11/pacing/0/epbp/1/keepalive/yes/fexp/51565115,52390982/mt/1796520056/sparams/expire,ei,ip,id,itag,source,requiressl,ratebypass,live,sgoap,sgovp,rqh,xpc,ss,ssa,bui,spc,vprv,reg,playlist_type/sig/AE0s2JYwRAIgc7we81NqxOrvde6tmbHEHTL2a8lQzwMocAz_8zkZPHYCIHshFk_wzw9csU2jd837YG6FUVcy-oqIQ9nEK-MCaAuP/lsparams/hls_chunk_host,initcwndbps,met,mh,mm,mn,ms,mv,mvi,pl,rms/lsig/APaTxxMwRQIhAPeHIFQ7D0xjA-KPzS9V7IW77_7gI6pB3O1aOoCketxwAiBtexCc34xs5nJOCpCjeUlOzeT0muOLA1eANX58eSn5Kw%3D%3D/playlist/index.m3u8
-
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/donpineda/Lista/refs/heads/main/logos/13cultura.png", 13 Cultura
-https://origin.dpsgo.com/ssai/event/GI-9cp_bT8KcerLpZwkuhw/master.m3u8
-
-
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/donpineda/Lista/refs/heads/main/logos/history.png", HISTORY
-http://15.204.246.24:8080/HistoryHD/index.m3u8
-
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/donpineda/Lista/refs/heads/main/logos/history2.png", HISTORY 2
-http://181.225.190.242:8000/play/a023
-
-
-
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/donpineda/Lista/refs/heads/main/logos/lovenature.png", Love Nature
-https://bantel-cdn1.iptvperu.tv:1936/ZyphraCast/love-nature/chunks.m3u8
-
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/donpineda/Lista/refs/heads/main/logos/lovenature.png", Love Nature 4K
-https://pb-ehs1glsha1juy.akamaized.net/Love_Nature_4Kp2160.m3u8
-
-#EXTINF:-1,Stingray Naturescape
-https://lotus.stingray.com/manifest/naturescape-a003-montreal/samsungtvplus/master.m3u8
-
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/donpineda/Lista/refs/heads/main/logos/animalplanett.png",Animal Planet
-http://181.224.255.210:8001/play/a0lz/index.m3u8
-
-
-
-
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/donpineda/Lista/refs/heads/main/logos/natgeo.png", National Geographic
-http://190.64.129.98:8080/NATGEO/index.m3u8
-
-
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/donpineda/Lista/refs/heads/main/logos/discovery.png", Discovery Channel
-http://190.61.42.218:9000/play/a05k/index.m3u8
-
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/donpineda/Lista/refs/heads/main/logos/discoverys.png", Discovery Science
-http://181.78.79.131:8000/play/a0pb
-
 
