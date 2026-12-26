@@ -40,7 +40,7 @@ https://redirector.rudo.video/hls-video/10b92cafdf3646cbc1e727f3dc76863621a327fd
 
 
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/donpineda/Lista/refs/heads/main/logos/meganoticias.png", Meganoticias Ahora
-http://15.204.196.147:22880/MEGANOTICIA-MEGAMEDIA-EE.UU-PROVEEDOR/video.m3u8
+https://cl-v1-c-e-aa1.cdn.mdstrm.com/live-stream-gdai/561430ae330428c223687e1e/linear/hls/pa/event/gMTfZO3XQTaa1D8xz5aWaw/stream/178eee8b-34d1-4335-8522-a41cf3090fa8:SCL2/variant/dab4573f1f72b7d5861f3110bd283105/bandwidth/2959550.m3u8?aid=53bc2bcae41e2d9c662e1ba7&uid=rMMFczbYBsqq6d62h3C3O13oMGacfJAI&sid=fWLLVkQ0HNuDU6vJPlIsBb0Iw8fjbgn0&pid=tY8A51QwYC9NdaDWotcE9nIqIfERE554&pid_dvr=ztRecdvy5jXJ4RfAlVQB9MKbVkbDIZgS&c=bff3f84f-2d64-45f3-9424-59b391e2f7d7&ref=https%3A%2F%2Fwww.meganoticias.cl%2F&without_cookies=false&listenerid=&dnt=true&access_token=N3VoCcOXxcehx9FA0edWVTnNVmhHGUygBh3dzkOhop0auIMEsUe6gVWGlH6v4lkNoBiMyfLHuVx&adInsertionGoogleStreamId=178eee8b-34d1-4335-8522-a41cf3090fa8%3ASCL2&CMCD=cid%3D%22561430ae330428c223687e1e%22%2Cmtp%3D79400%2Cot%3Dm%2Csf%3Dh%2Csid%3D%22tY8A51QwYC9NdaDWotcE9nIqIfERE554%22&es=cl-v1-c-e-aa1.cdn.mdstrm.com&ote=1798333152209&ot=yPrbSLDPOALVTsHXrPuznA&proto=https&pz=cl
 
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/donpineda/Lista/refs/heads/main/logos/chilevision%20noticias.png", Chilevisión Noticias
 https://redirector.rudo.video/hls-video/339f69c6122f6d8f4574732c235f09b7683e31a5/chvn/chvn.smil/playlist.m3u8?did=h6cl3936094137a41fa42b7afa51043d23f078017cd6e&ndvc=1
