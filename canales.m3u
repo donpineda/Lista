@@ -128,7 +128,8 @@ http://190.93.224.42/ESPN-3/index.m3u8
 
 
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/donpineda/Lista/refs/heads/main/logos/espn4.png",ESPN 4
-http://181.78.12.119:16123/play/ch90/index.m3u8
+http://190.93.224.42/ESPN-4/index.m3u8
+
 
 
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/donpineda/Lista/refs/heads/main/logos/espn5.png",ESPN 5
