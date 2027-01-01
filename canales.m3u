@@ -41,6 +41,7 @@ https://redirector.rudo.video/hls-video/10b92cafdf3646cbc1e727f3dc76863621a327fd
 
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/donpineda/Lista/refs/heads/main/logos/meganoticias.png", Meganoticias Ahora
 https://cl-v1-c-e-aa1.cdn.mdstrm.com/live-stream-gdai/561430ae330428c223687e1e/linear/hls/pa/event/gMTfZO3XQTaa1D8xz5aWaw/stream/14e0b3f5-b730-4810-9125-7436f5ad3ea3:SCL2/variant/dab4573f1f72b7d5861f3110bd283105/bandwidth/2959550.m3u8?aid=53bc2bcae41e2d9c662e1ba7&uid=rMMFczbYBsqq6d62h3C3O13oMGacfJAI&sid=E3JeAyilrA6sRyjFSL8c3wa8VgUF4bgT&pid=ne7h51lHruygjepK56EKkQmeLS3C1zQX&pid_dvr=bw1jxzhBaFuoBVLB04gvuPhaRjWLLM79&c=bff3f84f-2d64-45f3-9424-59b391e2f7d7&ref=https%3A%2F%2Fwww.meganoticias.cl%2F&without_cookies=false&listenerid=&dnt=true&access_token=rjN1wi9ueFFU8y2ZayPwndBeORIEndhbeWYxD3C3L4YcJvFVbWbXxfpcg28EBq77WknwujrOpeU&adInsertionGoogleStreamId=14e0b3f5-b730-4810-9125-7436f5ad3ea3%3ASCL2&CMCD=cid%3D%22561430ae330428c223687e1e%22%2Cmtp%3D80700%2Cot%3Dm%2Csf%3Dh%2Csid%3D%22ne7h51lHruygjepK56EKkQmeLS3C1zQX%22&es=cl-v1-c-e-aa1.cdn.mdstrm.com&ote=1798853453294&ot=1sSzxTo2t-9yTT9Lh2Q2AA&proto=https&pz=cl
+
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/donpineda/Lista/refs/heads/main/logos/chilevision%20noticias.png", Chilevisión Noticias
 https://redirector.rudo.video/hls-video/339f69c6122f6d8f4574732c235f09b7683e31a5/chvn/chvn.smil/playlist.m3u8?did=h6cl3936094137a41fa42b7afa51043d23f078017cd6e&ndvc=1
 
@@ -58,7 +59,7 @@ http://45.225.95.154:8081/mcg/chileinforma/playlist.m3u8?PlaylistM3UCL
 https://v2.tustreaming.cl/catvlive/index.m3u8
 
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/donpineda/Lista/refs/heads/main/logos/canalrural.png", Canal Rural
-https://www.youtube.com/watch?v=w78Zr0J-dIshttps://www.youtube.com/watch?v=w78Zr0J-dIs
+https://manifest.googlevideo.com/api/manifest/hls_variant/expire/1798791459/ei/www3a6HpNN2iobIPtvumgQ4/ip/191.119.76.25/id/w78Zr0J-dIs.7/source/yt_live_broadcast/requiressl/yes/xpc/EgVo2aDSNQ%3D%3D/hfr/1/playlist_duration/3600/manifest_duration/3600/demuxed/1/maudio/1/bui/AZIlyCjTb3wRIEt6L3Ff5IEf7-9I2czTSl1n7sPx5BNXVxIfcLvthGtvVvXn8m5I7_Asqviv9GNdQYfx/spc/nfZ8ZijDDo5UNoUzNgdb8MxBwRQGueWpeamsBe5Km91FnbGWYMDsvritwdA_/vprv/1/go/1/rqh/5/reg/0/pacing/0/epbp/1/rwd/1/nvgoi/1/short_key/1/ncsapi/1/keepalive/yes/fexp/51565116/dover/13/itag/0/playlist_type/DVR/sparams/expire%2Cei%2Cip%2Cid%2Csource%2Crequiressl%2Cxpc%2Chfr%2Cplaylist_duration%2Cmanifest_duration%2Cdemuxed%2Cmaudio%2Cbui%2Cspc%2Cvprv%2Cgo%2Crqh%2Creg%2Citag%2Cplaylist_type/sig/AE0s2JYwRQIgHaZQx05VgnbYWO0kpqxVaBpWVCy8drnSv0w0mkNzGNICIQCBoHmqvFqM4Y6tMP5s6qjc0ihBIR0PL7L67sP9Pvm0pg%3D%3D/file/index.m3u8
 
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/donpineda/Lista/refs/heads/main/logos/13cultura.png", 13 Cultura
 https://origin.dpsgo.com/ssai/event/GI-9cp_bT8KcerLpZwkuhw/master.m3u8
